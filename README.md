@@ -1,8 +1,8 @@
 # 🎨 Java Design Patterns
 
-[![Java](https://img.shields.io/badge/Java-17+-orange.svg)](https://www.oracle.com/java/)
-[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![Java](https://img.shields.io/badge/Java-11+-orange.svg)](https://www.oracle.com/java/)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](#license)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
 
 A comprehensive collection of **Gang of Four (GoF) Design Patterns** implemented in Java. This repository serves as a learning resource and reference guide for software developers looking to understand and apply design patterns in their projects.
 
@@ -304,7 +304,7 @@ Contributions are welcome! If you'd like to add more design patterns or improve 
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is open source and available for educational purposes. Feel free to use, modify, and distribute the code as needed.
 
 ## 👤 Author
 
